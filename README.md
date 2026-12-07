@@ -7,15 +7,15 @@ print("""
       
       """)
 
-# ==============================================================================
+
 # 1. CONSTANTES DEL SISTEMA (REGLAS DE NEGOCIO POR DEFECTO)
-# ==============================================================================
+
 PORCENTAJE_DESCUENTO = 0.15  # 15 % de descuento establecido en el enunciado
 
 
-# ==============================================================================
+
 # 2. FUNCIONES DE CÁLCULO Y LÓGICA DE NEGOCIO
-# ==============================================================================
+
 def calcular_precio_final(
     categoria: str,
     precio_base: float,
@@ -74,9 +74,9 @@ def obtener_estadisticas_menu(
     return total_productos, productos_con_descuento, ahorro_total
 
 
-# ==============================================================================
+
 # 3. PROCEDIMIENTOS DE ENTRADA Y VALIDACIÓN DE DATOS
-# ==============================================================================
+
 def leer_numero_positivo(mensaje: str) -> float:
     """
     Solicita un valor numérico por consola y valida que sea mayor a cero.
@@ -120,9 +120,9 @@ def agregar_producto_a_matriz(matriz_menu: list) -> None:
     print(f"\n  [OK] Producto '{nombre}' agregado correctamente al menú.")
 
 
-# ==============================================================================
+
 # 4. PROCEDIMIENTOS DE VISUALIZACIÓN (SALIDA)
-# ==============================================================================
+
 def mostrar_reporte_promociones(
     matriz_menu: list,
     categoria_objetivo: str,
@@ -189,9 +189,9 @@ def mostrar_menu_opciones() -> None:
     print("4. Salir del programa")
 
 
-# ==============================================================================
+
 # 5. PROGRAMA PRINCIPAL (CONTROL DE FLUJO)
-# ==============================================================================
+
 def main() -> None:
     # Parámetros iniciales de negocio
     categoria_objetivo = "Plato Fuerte"
